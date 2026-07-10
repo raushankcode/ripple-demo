@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+*.tgz
+
+# Ripple local cache — never commit intent files
+.ripple/.cache/
+.ripple/intents/

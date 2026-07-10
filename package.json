@@ -1,0 +1,10 @@
+{
+  "name": "ripple-demo",
+  "version": "1.0.0",
+  "description": "Fresh test repo for Ripple Enterprise Gate",
+  "scripts": {
+    "test": "echo \"Tests passed\"",
+    "build": "echo \"Build complete\""
+  },
+  "license": "MIT"
+}

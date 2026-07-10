@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "defaultMode": "file",
+  "riskRules": [
+    {
+      "paths": ["src/payments.ts", "src/payments/**"],
+      "risk": "critical",
+      "requireHumanBeforeEdit": true,
+      "note": "Payment logic — requires human approval before any AI agent edit"
+    },
+    {
+      "paths": ["src/auth.ts", "src/auth/**"],
+      "risk": "high",
+      "requireHumanBeforeEdit": false,
+      "note": "Authentication — must be declared in intent before editing"
+    },
+    {
+      "paths": ["src/utils.ts", "src/utils/**"],
+      "risk": "low",
+      "requireHumanBeforeEdit": false,
+      "note": "Utilities — safe to edit with a declared intent"
+    }
+  ]
+}
