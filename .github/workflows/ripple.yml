@@ -26,7 +26,6 @@ jobs:
           node-version: 20
 
       - name: Ripple CI gate
-        run: npx -y @getripple/cli@1.0.13 ci --base origin/${{ github.base_ref || 'main' }} --github-annotations --sha ${{ github.event.pull_request.head.sha || github.sha }}
-        env:
+run: npx -y @getripple/cli@latest ci --base origin/${{ github.base_ref || 'main' }} --github-annotations --sha ${{ github.event.pull_request.head.sha || github.sha }}        env:
           RIPPLE_API_KEY: ${{ secrets.RIPPLE_API_KEY }}
           RIPPLE_CLOUD_URL: ${{ secrets.RIPPLE_CLOUD_URL }}
