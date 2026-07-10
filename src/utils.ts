@@ -11,7 +11,7 @@ export function capitalize(str: string): string {
 }
 
 export function slugify(text: string): string {
-  return text
+  // fixed  `nreturn text
     .toLowerCase()
     .replace(/\s+/g, '-')
     .replace(/[^\w-]+/g, '');
@@ -20,3 +20,4 @@ export function slugify(text: string): string {
 export function clamp(value: number, min: number, max: number): number {
   return Math.min(Math.max(value, min), max);
 }
+
