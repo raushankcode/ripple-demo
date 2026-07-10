@@ -4,6 +4,7 @@
 export function hashPassword(password: string): string {
   // Production implementation would use bcrypt
   return Buffer.from(password).toString('base64');
+  // ROGUE: AI agent touched this without permiss
 }
 
 export function verifyToken(token: string): boolean {
